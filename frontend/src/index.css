@@ -1,0 +1,79 @@
+/* stylelint-disable at-rule-no-unknown */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* stylelint-enable at-rule-no-unknown */
+
+/* ========= GLOBAL RESET & THEME ========= */
+html,
+body,
+#root {
+  @apply h-full w-full bg-gradient-to-br from-teal-50 to-indigo-100 text-gray-800 font-sans antialiased;
+}
+
+* {
+  @apply box-border;
+}
+
+/* ========= SCROLLBAR ========= */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-indigo-300 rounded-full hover:bg-indigo-400;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+/* ========= DASHBOARD LAYOUT ========= */
+.container {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8;
+}
+
+/* ========= CARDS ========= */
+.card {
+  @apply bg-white/80 backdrop-blur-md shadow-lg rounded-2xl p-6 transition-transform transform hover:scale-[1.02] hover:shadow-2xl;
+}
+
+/* ========= BUTTONS ========= */
+.btn {
+  @apply px-4 py-2 rounded-xl font-medium shadow-md transition-all;
+}
+.btn-primary {
+  @apply bg-gradient-to-r from-teal-500 to-indigo-500 text-white hover:from-teal-600 hover:to-indigo-600;
+}
+.btn-secondary {
+  @apply bg-gray-200 text-gray-700 hover:bg-gray-300;
+}
+
+/* ========= TABLES ========= */
+.table {
+  @apply w-full border-collapse text-left text-sm;
+}
+.table th {
+  @apply bg-indigo-100 text-indigo-800 font-semibold p-3 border-b;
+}
+.table td {
+  @apply p-3 border-b;
+}
+
+/* ========= INPUTS ========= */
+.input {
+  @apply w-full px-3 py-2 rounded-lg border border-gray-300 focus:ring-2 focus:ring-indigo-400 outline-none;
+}
+
+
+/* Card style */
+.app-card {
+  @apply bg-white/95 backdrop-blur-lg rounded-2xl shadow-lg p-4;
+}
+.small-muted {
+  font-size: 0.875rem;
+  line-height: 1.25;
+  color: #6b7280;
+}
+.header-gradient {
+  background: linear-gradient(90deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+}
